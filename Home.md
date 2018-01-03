@@ -19,4 +19,3 @@ space separated rotated array
 output for above example : 5 1 2 3 4 
 
 Print a single line of  space-separated integers denoting the final state of the array after performing  left rotations.
-for more details  : see https://www.hackerrank.com/challenges/ctci-array-left-rotation/problem
